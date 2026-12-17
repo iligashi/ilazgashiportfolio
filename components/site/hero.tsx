@@ -110,8 +110,8 @@ export function Hero() {
             style={{ animationDelay: "0.25s" }}
           >
             I&apos;m <span className="text-foreground">Ilaz Gashi</span>. I build complete web products: React and
-            Next.js interfaces, Node APIs, PostgreSQL and MongoDB data, real-time features, and the tests and CI that
-            keep them shipping.
+            Next.js interfaces, Node.js and .NET APIs, multi-tenant SaaS, PostgreSQL, MySQL and MongoDB data, and the
+            tests and CI that keep them shipping.
           </p>
 
           <div className="fade-up flex flex-wrap items-center gap-3 md:justify-end" style={{ animationDelay: "0.35s" }}>
@@ -170,7 +170,7 @@ export function Hero() {
             ["Based in", profile.location],
             ["Local time", <LocalTime key="t" />],
             ["Currently", "Nexora Agency"],
-            ["Focus", "TypeScript · Node · SQL"],
+            ["Focus", "TypeScript · .NET · SQL"],
           ].map(([k, v], i) => (
             <div key={i}>
               <dt className="tracking-[0.18em] text-subtle uppercase">{k}</dt>
