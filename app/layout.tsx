@@ -17,7 +17,7 @@ const serif = Instrument_Serif({
 })
 
 const description =
-  "Ilaz Gashi is a full-stack engineer in Prishtina, Kosovo, building complete web products with TypeScript, React, Next.js, Node.js, PostgreSQL and MongoDB."
+  "Ilaz Gashi is a full-stack engineer in Prishtina, Kosovo, building complete web products and multi-tenant SaaS with TypeScript, React, Next.js, Node.js, C# and .NET, PostgreSQL, MySQL and MongoDB."
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.site),

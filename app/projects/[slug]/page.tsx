@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
 }
 
 function hostOf(url?: string) {
-  if (!url) return "github.com"
+  if (!url) return "source on github.com"
   try {
     return new URL(url).host
   } catch {
@@ -95,8 +95,19 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-line-strong px-5 py-2.5 text-sm transition-colors hover:border-foreground"
                 >
-                  <Github className="h-4 w-4" /> Source code
+                  <Github className="h-4 w-4" /> {project.repos?.length ? "Web app source" : "Source code"}
                 </a>
+                {project.repos?.map((repo) => (
+                  <a
+                    key={repo.href}
+                    href={repo.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-line-strong px-5 py-2.5 text-sm transition-colors hover:border-foreground"
+                  >
+                    <Github className="h-4 w-4" /> {repo.label}
+                  </a>
+                ))}
               </div>
             </Reveal>
           </header>
@@ -113,9 +124,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                     sizes="(max-width: 1200px) 100vw, 1152px"
                     className="object-cover object-top"
                   />
-                ) : (
+                ) : project.illustration === "kanban" ? (
                   <KanbanArt />
-                )}
+                ) : null}
               </div>
             </BrowserFrame>
           </Reveal>
@@ -123,7 +134,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <dl className="mt-10 grid gap-6 border-y border-line py-8 md:grid-cols-3">
             <div>
               <dt className="font-mono text-xs tracking-[0.16em] text-subtle uppercase">Role</dt>
-              <dd className="mt-2">Design, full-stack build, deployment</dd>
+              <dd className="mt-2">{cs.role ?? "Design, full-stack build, deployment"}</dd>
             </div>
             <div>
               <dt className="font-mono text-xs tracking-[0.16em] text-subtle uppercase">Stack</dt>

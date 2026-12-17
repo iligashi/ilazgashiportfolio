@@ -16,8 +16,13 @@ Personal site of Ilaz Gashi, full-stack engineer based in Prishtina, Kosovo.
 
 - **Flagship case study as a scroll story.** The Real Estate Marketplace section pins a browser frame and swaps
   real product screens as each chapter scrolls past, ending on an animated architecture diagram.
-- **Honest content.** Every project image is a screenshot of the live site, and every number comes from the
-  project's repository. Projects without a public demo use cover art labelled as an illustration.
+- **Case studies with real engineering.** MultiRent (multi-tenant SaaS with a .NET 10 API), DiasporaConnect
+  (marketplace with state machines, ledgers and an audit log), OnePosters, Flux Dekor and more, each with scope,
+  decisions and trade-offs.
+- **Honest content.** Every project image is a screenshot of the real product, and every number comes from the
+  project's repository. Projects without a screenshot use cover art labelled as an illustration.
+- **Secure headers and SEO.** HSTS, `nosniff`, framing protection and a referrer policy on every response;
+  `sitemap.xml` and `robots.txt` are generated from the project data.
 - **Fast first paint.** Pages are statically generated. Above-the-fold text uses CSS-only entrance animations, so it
   renders on the first frame without waiting for JavaScript.
 - **Accessible motion.** All animation respects `prefers-reduced-motion`. The page has a skip link, visible focus

@@ -9,13 +9,19 @@ import { projects, type Project } from "@/lib/projects"
 import { Reveal, SectionLabel, SplitWords, spotlightHandler } from "@/components/motion/primitives"
 import { KanbanArt } from "@/components/site/kanban-art"
 
-const order = ["fluks-dekor", "nobel-venues", "74-lounge-bar", "weather-dashboard", "task-manager"]
+const order = [
+  "multirent",
+  "diaspora-connect",
+  "oneposters",
+  "flux-dekor",
+  "nobel-venues",
+  "task-manager",
+  "74-lounge-bar",
+  "weather-dashboard",
+]
 const layout: Record<string, string> = {
-  "fluks-dekor": "md:col-span-2 md:row-span-2",
-  "nobel-venues": "",
-  "74-lounge-bar": "",
-  "weather-dashboard": "md:col-span-2",
-  "task-manager": "",
+  multirent: "md:col-span-2 md:row-span-2",
+  "flux-dekor": "md:col-span-2",
 }
 
 function Cover({ project, large }: { project: Project; large: boolean }) {
@@ -128,7 +134,7 @@ export function WorkGrid() {
           </h2>
           <Reveal delay={0.2}>
             <p className="max-w-xs text-sm leading-relaxed text-muted">
-              Commerce, hospitality, events and team tools. Screenshots are taken from the live sites.
+              Multi-tenant SaaS, marketplaces, commerce and team tools. Covers are screenshots of the real products.
             </p>
           </Reveal>
         </div>
